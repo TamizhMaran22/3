@@ -1,0 +1,336 @@
+0 verbose cli /usr/bin/node-18 /usr/bin/npm
+1 info using npm@10.8.2
+2 info using node@v18.20.8
+3 silly config load:file:/usr/lib/nodejs18/lib/node_modules/npm/npmrc
+4 silly config load:file:/root/backend/.npmrc
+5 silly config load:file:/root/.npmrc
+6 silly config load:file:/etc/npmrc
+7 verbose title npm install
+8 verbose argv "install" "-gpm2"
+9 verbose logfile logs-max:10 dir:/root/.npm/_logs/2026-07-31T10_47_24_894Z-
+10 verbose logfile /root/.npm/_logs/2026-07-31T10_47_24_894Z-debug-0.log
+11 silly packumentCache heap:491257856 maxSize:122814464 maxEntrySize:61407232
+12 silly logfile done cleaning log files
+13 silly idealTree buildDeps
+14 warn EBADENGINE Unsupported engine {
+14 warn EBADENGINE   package: 'brace-expansion@5.0.9',
+14 warn EBADENGINE   required: { node: '20 || >=22' },
+14 warn EBADENGINE   current: { node: 'v18.20.8', npm: '10.8.2' }
+14 warn EBADENGINE }
+15 silly reify moves {}
+16 silly audit bulk request {
+16 silly audit   '@mapbox/node-pre-gyp': [ '1.0.11' ],
+16 silly audit   '@types/node': [ '26.1.2' ],
+16 silly audit   abbrev: [ '1.1.1' ],
+16 silly audit   accepts: [ '1.3.8' ],
+16 silly audit   'agent-base': [ '6.0.2' ],
+16 silly audit   debug: [ '4.4.3', '2.6.9' ],
+16 silly audit   ms: [ '2.1.3', '2.0.0' ],
+16 silly audit   'ansi-regex': [ '5.0.1' ],
+16 silly audit   anymatch: [ '3.1.3' ],
+16 silly audit   aproba: [ '2.1.0' ],
+16 silly audit   'are-we-there-yet': [ '2.0.0' ],
+16 silly audit   'array-flatten': [ '1.1.1' ],
+16 silly audit   'aws-ssl-profiles': [ '1.1.2' ],
+16 silly audit   'balanced-match': [ '4.0.4', '1.0.2' ],
+16 silly audit   bcrypt: [ '5.1.1' ],
+16 silly audit   'binary-extensions': [ '2.3.0' ],
+16 silly audit   'body-parser': [ '1.20.6' ],
+16 silly audit   'brace-expansion': [ '5.0.9', '1.1.18' ],
+16 silly audit   braces: [ '3.0.3' ],
+16 silly audit   bytes: [ '3.1.2' ],
+16 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+16 silly audit   'call-bound': [ '1.0.4' ],
+16 silly audit   chokidar: [ '3.6.0' ],
+16 silly audit   chownr: [ '2.0.0' ],
+16 silly audit   'color-support': [ '1.1.3' ],
+16 silly audit   'concat-map': [ '0.0.1' ],
+16 silly audit   'console-control-strings': [ '1.1.0' ],
+16 silly audit   'content-disposition': [ '0.5.4' ],
+16 silly audit   'content-type': [ '1.0.5' ],
+16 silly audit   cookie: [ '0.7.2' ],
+16 silly audit   'cookie-parser': [ '1.4.7' ],
+16 silly audit   'cookie-signature': [ '1.0.6', '1.0.7' ],
+16 silly audit   cors: [ '2.8.6' ],
+16 silly audit   delegates: [ '1.0.0' ],
+16 silly audit   denque: [ '2.1.0' ],
+16 silly audit   depd: [ '2.0.0' ],
+16 silly audit   destroy: [ '1.2.0' ],
+16 silly audit   'detect-libc': [ '2.1.2' ],
+16 silly audit   dotenv: [ '16.6.1' ],
+16 silly audit   'dunder-proto': [ '1.0.1' ],
+16 silly audit   'ee-first': [ '1.1.1' ],
+16 silly audit   'emoji-regex': [ '8.0.0' ],
+16 silly audit   encodeurl: [ '2.0.0' ],
+16 silly audit   'es-define-property': [ '1.0.1' ],
+16 silly audit   'es-errors': [ '1.3.0' ],
+16 silly audit   'es-object-atoms': [ '1.1.2' ],
+16 silly audit   'escape-html': [ '1.0.3' ],
+16 silly audit   etag: [ '1.8.1' ],
+16 silly audit   express: [ '4.22.2' ],
+16 silly audit   'express-session': [ '1.19.0' ],
+16 silly audit   'fill-range': [ '7.1.1' ],
+16 silly audit   finalhandler: [ '1.3.2' ],
+16 silly audit   forwarded: [ '0.2.0' ],
+16 silly audit   fresh: [ '0.5.2' ],
+16 silly audit   'fs-minipass': [ '2.1.0' ],
+16 silly audit   minipass: [ '3.3.6', '5.0.0' ],
+16 silly audit   'fs.realpath': [ '1.0.0' ],
+16 silly audit   fsevents: [ '2.3.3' ],
+16 silly audit   'function-bind': [ '1.1.2' ],
+16 silly audit   gauge: [ '3.0.2' ],
+16 silly audit   'generate-function': [ '2.3.1' ],
+16 silly audit   'get-intrinsic': [ '1.3.0' ],
+16 silly audit   'get-proto': [ '1.0.1' ],
+16 silly audit   glob: [ '7.2.3' ],
+16 silly audit   'glob-parent': [ '5.1.2' ],
+16 silly audit   minimatch: [ '3.1.5', '10.2.6' ],
+16 silly audit   gopd: [ '1.2.0' ],
+16 silly audit   'has-flag': [ '3.0.0' ],
+16 silly audit   'has-symbols': [ '1.1.0' ],
+16 silly audit   'has-unicode': [ '2.0.1' ],
+16 silly audit   hasown: [ '2.0.4' ],
+16 silly audit   'http-errors': [ '2.0.1' ],
+16 silly audit   'https-proxy-agent': [ '5.0.1' ],
+16 silly audit   'iconv-lite': [ '0.4.24', '0.7.3' ],
+16 silly audit   'ignore-by-default': [ '1.0.1' ],
+16 silly audit   inflight: [ '1.0.6' ],
+16 silly audit   inherits: [ '2.0.4' ],
+16 silly audit   'ipaddr.js': [ '1.9.1' ],
+16 silly audit   'is-binary-path': [ '2.1.0' ],
+16 silly audit   'is-extglob': [ '2.1.1' ],
+16 silly audit   'is-fullwidth-code-point': [ '3.0.0' ],
+16 silly audit   'is-glob': [ '4.0.3' ],
+16 silly audit   'is-number': [ '7.0.0' ],
+16 silly audit   'is-property': [ '1.0.2' ],
+16 silly audit   long: [ '5.3.2' ],
+16 silly audit   'lru.min': [ '1.1.4' ],
+16 silly audit   'make-dir': [ '3.1.0' ],
+16 silly audit   semver: [ '6.3.1', '7.8.5' ],
+16 silly audit   'math-intrinsics': [ '1.1.0' ],
+16 silly audit   'media-typer': [ '0.3.0' ],
+16 silly audit   'merge-descriptors': [ '1.0.3' ],
+16 silly audit   methods: [ '1.1.2' ],
+16 silly audit   mime: [ '1.6.0' ],
+16 silly audit   'mime-db': [ '1.52.0' ],
+16 silly audit   'mime-types': [ '2.1.35' ],
+16 silly audit   minizlib: [ '2.1.2' ],
+16 silly audit   mkdirp: [ '1.0.4' ],
+16 silly audit   mysql2: [ '3.23.2' ],
+16 silly audit   'named-placeholders': [ '1.1.6' ],
+16 silly audit   negotiator: [ '0.6.3' ],
+16 silly audit   'node-addon-api': [ '5.1.0' ],
+16 silly audit   'node-fetch': [ '2.7.0' ],
+16 silly audit   nodemon: [ '3.1.14' ],
+16 silly audit   nopt: [ '5.0.0' ],
+16 silly audit   'normalize-path': [ '3.0.0' ],
+16 silly audit   npmlog: [ '5.0.1' ],
+16 silly audit   'object-assign': [ '4.1.1' ],
+16 silly audit   'object-inspect': [ '1.13.4' ],
+16 silly audit   'on-finished': [ '2.4.1' ],
+16 silly audit   'on-headers': [ '1.1.0' ],
+16 silly audit   once: [ '1.4.0' ],
+16 silly audit   parseurl: [ '1.3.3' ],
+16 silly audit   'path-is-absolute': [ '1.0.1' ],
+16 silly audit   'path-to-regexp': [ '0.1.13' ],
+16 silly audit   picomatch: [ '2.3.2' ],
+16 silly audit   'proxy-addr': [ '2.0.7' ],
+16 silly audit   'pstree.remy': [ '1.1.8' ],
+16 silly audit   qs: [ '6.15.3' ],
+16 silly audit   'random-bytes': [ '1.0.0' ],
+16 silly audit   'range-parser': [ '1.2.1' ],
+16 silly audit   'raw-body': [ '2.5.3' ],
+16 silly audit   'readable-stream': [ '3.6.2' ],
+16 silly audit   readdirp: [ '3.6.0' ],
+16 silly audit   rimraf: [ '3.0.2' ],
+16 silly audit   'safe-buffer': [ '5.2.1' ],
+16 silly audit   'safer-buffer': [ '2.1.2' ],
+16 silly audit   send: [ '0.19.2' ],
+16 silly audit   'serve-static': [ '1.16.3' ],
+16 silly audit   'set-blocking': [ '2.0.0' ],
+16 silly audit   setprototypeof: [ '1.2.0' ],
+16 silly audit   'side-channel': [ '1.1.1' ],
+16 silly audit   'side-channel-list': [ '1.0.1' ],
+16 silly audit   'side-channel-map': [ '1.0.1' ],
+16 silly audit   'side-channel-weakmap': [ '1.0.2' ],
+16 silly audit   'signal-exit': [ '3.0.7' ],
+16 silly audit   'simple-update-notifier': [ '2.0.0' ],
+16 silly audit   'sql-escaper': [ '1.5.1' ],
+16 silly audit   statuses: [ '2.0.2' ],
+16 silly audit   string_decoder: [ '1.3.0' ],
+16 silly audit   'string-width': [ '4.2.3' ],
+16 silly audit   'strip-ansi': [ '6.0.1' ],
+16 silly audit   'supports-color': [ '5.5.0' ],
+16 silly audit   tar: [ '6.2.1' ],
+16 silly audit   'to-regex-range': [ '5.0.1' ],
+16 silly audit   toidentifier: [ '1.0.1' ],
+16 silly audit   touch: [ '3.1.1' ],
+16 silly audit   tr46: [ '0.0.3' ],
+16 silly audit   'type-is': [ '1.6.18' ],
+16 silly audit   'uid-safe': [ '2.1.5' ],
+16 silly audit   undefsafe: [ '2.0.5' ],
+16 silly audit   'undici-types': [ '8.3.0' ],
+16 silly audit   unpipe: [ '1.0.0' ],
+16 silly audit   'util-deprecate': [ '1.0.2' ],
+16 silly audit   'utils-merge': [ '1.0.1' ],
+16 silly audit   vary: [ '1.1.2' ],
+16 silly audit   'webidl-conversions': [ '3.0.1' ],
+16 silly audit   'whatwg-url': [ '5.0.0' ],
+16 silly audit   'wide-align': [ '1.1.5' ],
+16 silly audit   wrappy: [ '1.0.2' ],
+16 silly audit   yallist: [ '4.0.0' ]
+16 silly audit }
+17 verbose reify failed optional dependency /root/backend/node_modules/fsevents
+18 silly reify mark deleted [ '/root/backend/node_modules/fsevents' ]
+19 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 394ms
+20 silly audit report {
+20 silly audit report   'brace-expansion': [
+20 silly audit report     {
+20 silly audit report       id: 1124334,
+20 silly audit report       url: 'https://github.com/advisories/GHSA-mh99-v99m-4gvg',
+20 silly audit report       title: 'brace-expansion: DoS via unbounded expansion length causing an out-of-memory process crash',
+20 silly audit report       severity: 'high',
+20 silly audit report       vulnerable_versions: '<=5.0.7',
+20 silly audit report       cwe: [Array],
+20 silly audit report       cvss: [Object]
+20 silly audit report     }
+20 silly audit report   ],
+20 silly audit report   tar: [
+20 silly audit report     {
+20 silly audit report       id: 1112659,
+20 silly audit report       url: 'https://github.com/advisories/GHSA-34x7-hfp2-rc4v',
+20 silly audit report       title: 'node-tar Vulnerable to Arbitrary File Creation/Overwrite via Hardlink Path Traversal',
+20 silly audit report       severity: 'high',
+20 silly audit report       vulnerable_versions: '<7.5.7',
+20 silly audit report       cwe: [Array],
+20 silly audit report       cvss: [Object]
+20 silly audit report     },
+20 silly audit report     {
+20 silly audit report       id: 1113300,
+20 silly audit report       url: 'https://github.com/advisories/GHSA-8qq5-rm4j-mr97',
+20 silly audit report       title: 'node-tar is Vulnerable to Arbitrary File Overwrite and Symlink Poisoning via Insufficient Path Sanitization',
+20 silly audit report       severity: 'high',
+20 silly audit report       vulnerable_versions: '<=7.5.2',
+20 silly audit report       cwe: [Array],
+20 silly audit report       cvss: [Object]
+20 silly audit report     },
+20 silly audit report     {
+20 silly audit report       id: 1113375,
+20 silly audit report       url: 'https://github.com/advisories/GHSA-83g3-92jg-28cx',
+20 silly audit report       title: 'Arbitrary File Read/Write via Hardlink Target Escape Through Symlink Chain in node-tar Extraction',
+20 silly audit report       severity: 'high',
+20 silly audit report       vulnerable_versions: '<7.5.8',
+20 silly audit report       cwe: [Array],
+20 silly audit report       cvss: [Object]
+20 silly audit report     },
+20 silly audit report     {
+20 silly audit report       id: 1114200,
+20 silly audit report       url: 'https://github.com/advisories/GHSA-qffp-2rhf-9h96',
+20 silly audit report       title: 'tar has Hardlink Path Traversal via Drive-Relative Linkpath',
+20 silly audit report       severity: 'high',
+20 silly audit report       vulnerable_versions: '<=7.5.9',
+20 silly audit report       cwe: [Array],
+20 silly audit report       cvss: [Object]
+20 silly audit report     },
+20 silly audit report     {
+20 silly audit report       id: 1114302,
+20 silly audit report       url: 'https://github.com/advisories/GHSA-9ppj-qmqm-q256',
+20 silly audit report       title: 'node-tar Symlink Path Traversal via Drive-Relative Linkpath',
+20 silly audit report       severity: 'high',
+20 silly audit report       vulnerable_versions: '<=7.5.10',
+20 silly audit report       cwe: [Array],
+20 silly audit report       cvss: [Object]
+20 silly audit report     },
+20 silly audit report     {
+20 silly audit report       id: 1120782,
+20 silly audit report       url: 'https://github.com/advisories/GHSA-vmf3-w455-68vh',
+20 silly audit report       title: 'node-tar applies PAX size override to intermediary GNU long-name/long-link headers, causing tar parser interpretation differential (file smuggling)',
+20 silly audit report       severity: 'moderate',
+20 silly audit report       vulnerable_versions: '<=7.5.15',
+20 silly audit report       cwe: [Array],
+20 silly audit report       cvss: [Object]
+20 silly audit report     },
+20 silly audit report     {
+20 silly audit report       id: 1114680,
+20 silly audit report       url: 'https://github.com/advisories/GHSA-r6q2-hw4h-h46w',
+20 silly audit report       title: 'Race Condition in node-tar Path Reservations via Unicode Ligature Collisions on macOS APFS',
+20 silly audit report       severity: 'high',
+20 silly audit report       vulnerable_versions: '<=7.5.3',
+20 silly audit report       cwe: [Array],
+20 silly audit report       cvss: [Object]
+20 silly audit report     },
+20 silly audit report     {
+20 silly audit report       id: 1123939,
+20 silly audit report       url: 'https://github.com/advisories/GHSA-w8wr-v893-vjvp',
+20 silly audit report       title: 'node-tar: Process crash via PAX numeric path type confusion',
+20 silly audit report       severity: 'moderate',
+20 silly audit report       vulnerable_versions: '<=7.5.17',
+20 silly audit report       cwe: [Array],
+20 silly audit report       cvss: [Object]
+20 silly audit report     },
+20 silly audit report     {
+20 silly audit report       id: 1123940,
+20 silly audit report       url: 'https://github.com/advisories/GHSA-23hp-3jrh-7fpw',
+20 silly audit report       title: 'node-tar: Decompression/parse DoS via unlimited input',
+20 silly audit report       severity: 'critical',
+20 silly audit report       vulnerable_versions: '<=7.5.18',
+20 silly audit report       cwe: [Array],
+20 silly audit report       cvss: [Object]
+20 silly audit report     },
+20 silly audit report     {
+20 silly audit report       id: 1123941,
+20 silly audit report       url: 'https://github.com/advisories/GHSA-8x88-c5mf-7j5w',
+20 silly audit report       title: 'node-tar: Negative tar entry size causes infinite loop in archive replace',
+20 silly audit report       severity: 'high',
+20 silly audit report       vulnerable_versions: '<=7.5.17',
+20 silly audit report       cwe: [Array],
+20 silly audit report       cvss: [Object]
+20 silly audit report     },
+20 silly audit report     {
+20 silly audit report       id: 1123942,
+20 silly audit report       url: 'https://github.com/advisories/GHSA-gvwx-54wh-qm9j',
+20 silly audit report       title: 'node-tar: Uncaught Exception DoS via NUL byte in PAX path/linkpath records',
+20 silly audit report       severity: 'moderate',
+20 silly audit report       vulnerable_versions: '<=7.5.16',
+20 silly audit report       cwe: [Array],
+20 silly audit report       cvss: [Object]
+20 silly audit report     },
+20 silly audit report     {
+20 silly audit report       id: 1124287,
+20 silly audit report       url: 'https://github.com/advisories/GHSA-r292-9mhp-454m',
+20 silly audit report       title: 'node-tar: Uncontrolled recursion in mapHas/filesFilter allows uncatchable stack-overflow DoS via crafted long-path tar with member selection',
+20 silly audit report       severity: 'moderate',
+20 silly audit report       vulnerable_versions: '<=7.5.20',
+20 silly audit report       cwe: [Array],
+20 silly audit report       cvss: [Object]
+20 silly audit report     }
+20 silly audit report   ]
+20 silly audit report }
+21 silly packumentCache corgi:https://registry.npmjs.org/brace-expansion cache-miss
+22 silly packumentCache corgi:https://registry.npmjs.org/tar cache-miss
+23 http fetch GET 200 https://registry.npmjs.org/brace-expansion 24ms (cache hit)
+24 silly packumentCache corgi:https://registry.npmjs.org/brace-expansion set size:34964 disposed:false
+25 http fetch GET 200 https://registry.npmjs.org/tar 26ms (cache hit)
+26 silly packumentCache corgi:https://registry.npmjs.org/tar set size:208035 disposed:false
+27 silly packumentCache corgi:https://registry.npmjs.org/minimatch cache-miss
+28 http fetch GET 200 https://registry.npmjs.org/minimatch 16ms (cache hit)
+29 silly packumentCache corgi:https://registry.npmjs.org/minimatch set size:169442 disposed:false
+30 silly packumentCache corgi:https://registry.npmjs.org/@mapbox%2fnode-pre-gyp cache-miss
+31 http fetch GET 200 https://registry.npmjs.org/@mapbox%2fnode-pre-gyp 4ms (cache hit)
+32 silly packumentCache corgi:https://registry.npmjs.org/@mapbox%2fnode-pre-gyp set size:47144 disposed:false
+33 silly packumentCache corgi:https://registry.npmjs.org/glob cache-miss
+34 http fetch GET 200 https://registry.npmjs.org/glob 4ms (cache hit)
+35 silly packumentCache corgi:https://registry.npmjs.org/glob set size:199194 disposed:false
+36 silly packumentCache corgi:https://registry.npmjs.org/bcrypt cache-miss
+37 http fetch GET 200 https://registry.npmjs.org/bcrypt 4ms (cache hit)
+38 silly packumentCache corgi:https://registry.npmjs.org/bcrypt set size:52606 disposed:false
+39 silly packumentCache corgi:https://registry.npmjs.org/rimraf cache-miss
+40 http fetch GET 200 https://registry.npmjs.org/rimraf 3ms (cache hit)
+41 silly packumentCache corgi:https://registry.npmjs.org/rimraf set size:87794 disposed:false
+42 silly ADD
+43 verbose cwd /root/backend
+44 verbose os Linux 6.18.38-76.139.amzn2023.x86_64
+45 verbose node v18.20.8
+46 verbose npm  v10.8.2
+47 verbose exit 0
+48 info ok
