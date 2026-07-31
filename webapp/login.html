@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Log in — FreshCart</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="brand"><span class="leaf">🍃</span>FreshCart</div>
+  <div class="nav-links">
+    <a href="index.html" data-page="index.html">Home</a>
+    <a href="contact.html" data-page="contact.html">Contact</a>
+    <a href="login.html" data-page="login.html">Log in</a>
+    <a href="register.html" data-page="register.html" class="cta">Sign up</a>
+  </div>
+</nav>
+
+<main class="auth-wrap">
+  <div class="auth-card">
+    <span class="eyebrow">Welcome back</span>
+    <h1>Log in to FreshCart</h1>
+    <p class="sub">Enter your username and password to continue shopping.</p>
+
+    <div id="form-msg" class="form-msg"></div>
+
+    <form id="login-form" novalidate>
+      <div class="field">
+        <label for="username">Username</label>
+        <input type="text" id="username" name="username" autocomplete="username" required>
+      </div>
+      <div class="field">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" autocomplete="current-password" required>
+      </div>
+      <button type="submit" class="btn btn-primary btn-block">Log in</button>
+    </form>
+
+    <div class="auth-foot">
+      Don't have an account? <a href="register.html">Sign up</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <span>© 2026 FreshCart</span>
+  <span>Fresh fruit, honestly sourced.</span>
+</footer>
+
+<script src="js/script.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>

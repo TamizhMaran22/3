@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Orders — FreshCart</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="brand"><span class="leaf">🍃</span>FreshCart</div>
+  <div class="nav-links">
+    <a href="welcome.html" data-page="welcome.html">Welcome</a>
+    <a href="shop.html" data-page="shop.html">Shop</a>
+    <a href="orders.html" data-page="orders.html">My Orders</a>
+    <a href="#" id="logout-btn" class="cta">Log out</a>
+  </div>
+</nav>
+
+<main id="orders-root" class="section container">
+  <div class="section-head">
+    <span class="eyebrow">Order history</span>
+    <h2>My orders</h2>
+    <p>Everything you've ordered from FreshCart, most recent first.</p>
+  </div>
+
+  <div id="orders-list">
+    <div class="empty-state">Loading your orders…</div>
+  </div>
+</main>
+
+<footer>
+  <span>© 2026 FreshCart</span>
+  <span>Fresh fruit, honestly sourced.</span>
+</footer>
+
+<script src="js/script.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/orders.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shop — FreshCart</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="brand"><span class="leaf">🍃</span>FreshCart</div>
+  <div class="nav-links">
+    <a href="welcome.html" data-page="welcome.html">Welcome</a>
+    <a href="shop.html" data-page="shop.html">Shop</a>
+    <a href="orders.html" data-page="orders.html">My Orders</a>
+    <a href="#" id="logout-btn" class="cta">Log out</a>
+  </div>
+</nav>
+
+<main id="shop-root" class="section container">
+  <div class="section-head">
+    <span class="eyebrow">Today's fruit</span>
+    <h2>Fill your basket</h2>
+    <p>Prices update live as you adjust quantity. Checkout on the right when you're ready.</p>
+  </div>
+
+  <div class="shop-layout">
+    <div id="product-grid" class="product-grid">
+      <div class="empty-state">Loading fruit…</div>
+    </div>
+
+    <aside class="cart-panel">
+      <h3>Your cart</h3>
+      <div id="cart-items"><div class="cart-empty">Your cart is empty. Add some fruit!</div></div>
+      <div class="cart-total">
+        <span>Total</span>
+        <span id="cart-total-amount">₹0.00</span>
+      </div>
+
+      <div id="checkout-msg" class="form-msg"></div>
+
+      <form id="checkout-form" novalidate>
+        <div class="field">
+          <label for="shipping_address">Delivery address</label>
+          <textarea id="shipping_address" name="shipping_address" required placeholder="House no, street, city, PIN"></textarea>
+        </div>
+        <div class="field">
+          <label for="contact_phone">Contact phone</label>
+          <input type="tel" id="contact_phone" name="contact_phone" placeholder="For delivery updates">
+        </div>
+        <div class="field">
+          <label for="payment_method">Payment method</label>
+          <select id="payment_method" name="payment_method">
+            <option value="cod">Cash on delivery</option>
+            <option value="card">Card</option>
+            <option value="upi">UPI</option>
+          </select>
+        </div>
+        <button type="submit" id="place-order-btn" class="btn btn-accent btn-block" disabled>Place order</button>
+      </form>
+    </aside>
+  </div>
+</main>
+
+<footer>
+  <span>© 2026 FreshCart</span>
+  <span>Fresh fruit, honestly sourced.</span>
+</footer>
+
+<script src="js/script.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/shop.js"></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sign up — FreshCart</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="brand"><span class="leaf">🍃</span>FreshCart</div>
+  <div class="nav-links">
+    <a href="index.html" data-page="index.html">Home</a>
+    <a href="contact.html" data-page="contact.html">Contact</a>
+    <a href="login.html" data-page="login.html">Log in</a>
+    <a href="register.html" data-page="register.html" class="cta">Sign up</a>
+  </div>
+</nav>
+
+<main class="auth-wrap">
+  <div class="auth-card">
+    <span class="eyebrow">New here?</span>
+    <h1>Create your account</h1>
+    <p class="sub">Stored securely in MySQL — your password is hashed, never stored as plain text.</p>
+
+    <div id="form-msg" class="form-msg"></div>
+
+    <form id="register-form" novalidate>
+      <div class="field">
+        <label for="full_name">Full name</label>
+        <input type="text" id="full_name" name="full_name" autocomplete="name">
+      </div>
+      <div class="field">
+        <label for="username">Username</label>
+        <input type="text" id="username" name="username" autocomplete="username" required>
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" autocomplete="email" required>
+      </div>
+      <div class="field">
+        <label for="phone">Phone</label>
+        <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="For delivery updates">
+      </div>
+      <div class="field">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" autocomplete="new-password" minlength="8" required>
+      </div>
+      <button type="submit" class="btn btn-primary btn-block">Create account</button>
+    </form>
+
+    <div class="auth-foot">
+      Already have an account? <a href="login.html">Log in</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <span>© 2026 FreshCart</span>
+  <span>Fresh fruit, honestly sourced.</span>
+</footer>
+
+<script src="js/script.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>

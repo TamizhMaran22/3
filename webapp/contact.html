@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — FreshCart</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="brand"><span class="leaf">🍃</span>FreshCart</div>
+  <div class="nav-links">
+    <a href="index.html" data-page="index.html">Home</a>
+    <a href="contact.html" data-page="contact.html">Contact</a>
+    <a href="login.html" data-page="login.html">Log in</a>
+    <a href="register.html" data-page="register.html" class="cta">Sign up</a>
+  </div>
+</nav>
+
+<main class="section container">
+  <div class="contact-grid">
+    <div>
+      <span class="eyebrow">Get in touch</span>
+      <h1 style="font-size:2rem; margin:10px 0 14px;">Questions about your order?</h1>
+      <p style="color:var(--text-dim); max-width:420px; line-height:1.6;">
+        This is a demo form — it doesn't submit anywhere yet. In a real deployment it
+        would post to an <code>/api/contact</code> route on the App tier, the same way
+        checkout posts to <code>/api/orders</code>.
+      </p>
+    </div>
+
+    <div class="auth-card" style="max-width:none;">
+      <form id="contact-form" novalidate onsubmit="return false;">
+        <div class="field">
+          <label for="c-name">Name</label>
+          <input type="text" id="c-name" name="name">
+        </div>
+        <div class="field">
+          <label for="c-email">Email</label>
+          <input type="email" id="c-email" name="email">
+        </div>
+        <div class="field">
+          <label for="c-message">Message</label>
+          <textarea id="c-message" name="message" placeholder="How can we help?"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Send message</button>
+      </form>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <span>© 2026 FreshCart</span>
+  <span>Fresh fruit, honestly sourced.</span>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
+
